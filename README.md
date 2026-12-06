@@ -7,7 +7,7 @@ Free to use as a **reference or starting point** for your capstone or thesis pro
 
 ## ⬇️ Download
 
-Click the green **Code** button → **Download ZIP**, or get the ready-to-use package from the **[Releases](../../releases/latest)** page.
+Click the green **Code** button → **Download ZIP**, then extract it. Everything (code, database, documentation) is inside.
 
 ## ✨ Features
 
